@@ -33,7 +33,7 @@ public class Cliente{
     }
 
     public String toString() {
-        return "Cliente [id: " + id + ", nome: " + nome + ", telefone: " + telefone + "]";
+        return String.format("ID: %d | Nome: %s | Telefone: %s", id, nome, telefone);
     }
 
 

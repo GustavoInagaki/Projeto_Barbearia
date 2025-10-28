@@ -5,11 +5,13 @@ public class Servico {
     private int id;
     private String nome;
     private double preco;
+    private int duracaoMinutos;
 
-    public Servico(int id, String nome, double preco) {
+    public Servico(int id, String nome, double preco, int duracaoMinutos) {
         this.id = id;
         this.nome = nome;
         this.preco = preco;
+        this.duracaoMinutos = duracaoMinutos;
     }
 
     public int getId() {
@@ -31,8 +33,17 @@ public class Servico {
         this.preco = preco;
     }
 
+    public int getDuracaoMinutos() {
+        return duracaoMinutos;
+    }
+    public void setDuracaoMinutos(int duracaoMinutos) {
+        this.duracaoMinutos = duracaoMinutos;
+    }
+
+
     public String toString() {
-        return "Servico [id: " + id + ", nome: " + nome + ", preco: " + preco + "]";
+        return String.format("ID: %d | Nome: %s | Preço: R$ %.2f | Duração: %d minutos", id, nome, preco, duracaoMinutos);
+        
     }
 
 
